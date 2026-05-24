@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Football Tool Hub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial;
+            background: #0f172a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        h1 {
+            color: #22c55e;
+        }
+        .card {
+            background: #1e293b;
+            padding: 15px;
+            margin: 10px auto;
+            width: 90%;
+            max-width: 400px;
+            border-radius: 10px;
+        }
+        button {
+            padding: 10px;
+            border: none;
+            background: #22c55e;
+            color: black;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<h1>⚽ Football Tool Hub</h1>
+<p>Free football tools for fun & ideas</p>
+
+<div class="card">
+    <h2>Random Team Name</h2>
+    <p id="team">Click generate</p>
+    <button onclick="genTeam()">Generate</button>
+</div>
+
+<div class="card">
+    <h2>EA FC Tip</h2>
+    <p id="tip">Click for tip</p>
+    <button onclick="genTip()">Get Tip</button>
+</div>
+
+<script>
+function genTeam() {
+    const names = [
+        "FC Raca United",
+        "Black Lions FC",
+        "Storm Strikers",
+        "Royal Warriors",
+        "Desert FC"
+    ];
+    document.getElementById("team").innerText =
+        names[Math.floor(Math.random() * names.length)];
+}
+
+function genTip() {
+    const tips = [
+        "Don't sprint all the time in EA FC",
+        "Use through balls behind defenders",
+        "Switch formation mid-game",
+        "Defend manually, not AI",
+        "Use fast wingers for counters"
+    ];
+    document.getElementById("tip").innerText =
+        tips[Math.floor(Math.random() * tips.length)];
+}
+</script>
+
+</body>
+  </html>
